@@ -1,0 +1,28 @@
+# 应用程序配置文件
+# 创建时间: Wed Mar 06 10:30:00 CST 2024
+
+# 应用配置
+app.name=MyApplication
+app.version=2.1.0
+app.author=John Doe
+
+# 服务器配置
+server.host=127.0.0.1
+server.port=8080
+server.timeout=60
+
+# 数据库配置
+database.url=jdbc:mysql://localhost:3306/testdb
+database.username=admin
+database.password=secret123
+database.pool.size=20
+
+# 日志配置
+log.level=DEBUG
+log.file=app.log
+log.max.size=10MB
+
+# 功能开关
+debug.mode=true
+cache.enabled=false
+notifications=true
